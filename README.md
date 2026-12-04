@@ -67,15 +67,9 @@ CSS media queries change the layout at [600px and 900px]. On small screens the h
 
 ## Accessibility
 
-- Skip link to jump to the main content
-- Questions grouped with `fieldset` and `legend`, and every input has a label
-- Visible keyboard focus on all interactive elements
-- Right and wrong answers are shown in words, not only colour
-- Focus moves to each new question and to the results heading
-- `lang="en"` set on every page
-- [Add any other steps you took, such as `alt` text if you added images.]
+See the below lighthouse report
 
-
+![Accessibility Report](assets/images/screenshots/Accesssibility-Report.png)
 
 ## Technologies used
 
